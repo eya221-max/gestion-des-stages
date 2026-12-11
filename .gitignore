@@ -1,0 +1,27 @@
+# React
+node_modules/
+dist/
+build/
+
+# Spring Boot
+target/
+*.class
+
+# Fichiers sensibles
+.env
+.env.*
+!.env.example
+application.properties
+application-local.yml
+application-local.yaml
+
+# IDE
+.vscode/
+.idea/
+.settings/
+.metadata/
+.classpath
+.project
+
+# Logs
+*.log

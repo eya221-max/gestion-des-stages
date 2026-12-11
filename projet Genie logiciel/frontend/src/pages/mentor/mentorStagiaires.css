@@ -1,0 +1,886 @@
+
+/* =========================================
+   ESPACE MENTOR - MES STAGIAIRES
+========================================= */
+
+.mentor-trainees {
+  --trainee-ink: #20352a;
+  --trainee-muted: #7b8b80;
+  --trainee-green: #39734c;
+  --trainee-light: #f4f8f3;
+
+  width: 100%;
+  color: var(--trainee-ink);
+  font-family: inherit;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.mentor-trainees-hero {
+  position: relative;
+  display: flex;
+  min-height: 205px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  overflow: hidden;
+  margin-bottom: 25px;
+  padding: 35px 38px;
+  border: 1px solid #e2ebe1;
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(177, 210, 175, .35),
+      transparent 32%
+    ),
+    linear-gradient(115deg, #ffffff, #f1f7ef);
+}
+
+.mentor-trainees-hero > div:first-child {
+  position: relative;
+  z-index: 2;
+}
+
+.mentor-trainees-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  color: #64846a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.mentor-trainees-hero h1 {
+  margin: 0 0 10px;
+  color: #263c2d;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: -.8px;
+}
+
+.mentor-trainees-hero p {
+  max-width: 440px;
+  margin: 0;
+  color: #829087;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.mentor-trainees-hero-note {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  max-width: 310px;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 19px;
+  border: 1px solid rgba(220, 233, 218, .9);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, .8);
+  box-shadow: 0 5px 20px rgba(44, 83, 49, .04);
+}
+
+.mentor-trainees-hero-note > span {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 12px;
+  background: #eaf3e7;
+  color: #54815c;
+}
+
+.mentor-trainees-hero-note > div {
+  display: grid;
+  gap: 5px;
+}
+
+.mentor-trainees-hero-note strong {
+  color: #405b46;
+  font-size: 11px;
+}
+
+.mentor-trainees-hero-note small {
+  color: #89978d;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.mentor-trainees-decor {
+  position: absolute;
+  top: -75px;
+  right: 290px;
+  width: 260px;
+  height: 260px;
+  opacity: .7;
+}
+
+.mentor-trainees-decor > span {
+  position: absolute;
+  inset: 15px;
+  border: 1px solid rgba(113, 151, 113, .17);
+  border-radius: 50%;
+}
+
+.mentor-trainees-decor > span::before,
+.mentor-trainees-decor > span::after {
+  position: absolute;
+  inset: 28px;
+  border: 1px solid rgba(113, 151, 113, .14);
+  border-radius: 50%;
+  content: '';
+}
+
+.mentor-trainees-decor > span::after {
+  inset: 55px;
+}
+
+.mentor-trainees-decor > i {
+  position: absolute;
+  top: 120px;
+  left: 120px;
+  width: 14px;
+  height: 14px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #7da77f;
+  box-shadow: 0 0 0 7px rgba(125, 167, 127, .13);
+}
+
+.mentor-trainees-decor > b {
+  position: absolute;
+  top: 70px;
+  right: 45px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #c9a270;
+}
+
+/* =========================================
+   STATISTIQUES
+========================================= */
+
+.mentor-trainees-summary {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.mentor-trainees-summary-card {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 120px;
+  grid-template-columns: 43px minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  column-gap: 11px;
+  padding: 18px 15px;
+  border: 1px solid #e7eee6;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(38, 66, 43, .025);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.mentor-trainees-summary-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(38, 66, 43, .07);
+}
+
+.mentor-trainees-summary-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  grid-row: 1 / 3;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.mentor-trainees-summary-icon.green {
+  background: #eaf4e9;
+  color: #54845b;
+}
+
+.mentor-trainees-summary-icon.blue {
+  background: #eaf2f7;
+  color: #638ba2;
+}
+
+.mentor-trainees-summary-icon.amber {
+  background: #fbf2e3;
+  color: #b08b50;
+}
+
+.mentor-trainees-summary-card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.mentor-trainees-summary-card > div > span {
+  color: #78877d;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.mentor-trainees-summary-card > div > strong {
+  color: #263d2e;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.mentor-trainees-summary-card > small {
+  grid-column: 1 / 3;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #edf1ec;
+  color: #9aa69c;
+  font-size: 9px;
+}
+
+/* =========================================
+   SECTION LISTE
+========================================= */
+
+.mentor-trainees-list-section {
+  padding: 27px;
+  border: 1px solid #e5ece4;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 5px 22px rgba(42, 73, 52, .035);
+}
+
+.mentor-trainees-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.mentor-trainees-section-heading h2 {
+  margin: 0 0 7px;
+  color: #263d2e;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.mentor-trainees-section-heading p {
+  margin: 0;
+  color: #89968d;
+  font-size: 12px;
+}
+
+.mentor-trainees-section-total {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border: 1px solid #e5eee3;
+  border-radius: 9px;
+  background: #f7faf6;
+  color: #618069;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =========================================
+   RECHERCHE ET TRI
+========================================= */
+
+.mentor-trainees-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 23px 0 21px;
+  padding-bottom: 19px;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.mentor-trainees-search,
+.mentor-trainees-sort {
+  display: flex;
+  min-height: 43px;
+  align-items: center;
+  gap: 9px;
+  padding: 0 13px;
+  border: 1px solid #e4ebe3;
+  border-radius: 10px;
+  background: #fff;
+  color: #84938a;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.mentor-trainees-search {
+  flex: 1;
+  max-width: 480px;
+}
+
+.mentor-trainees-search:focus-within,
+.mentor-trainees-sort:focus-within {
+  border-color: #8daf91;
+  box-shadow: 0 0 0 4px rgba(86, 132, 92, .09);
+}
+
+.mentor-trainees-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--trainee-ink);
+  font-size: 12px;
+}
+
+.mentor-trainees-search input::placeholder {
+  color: #a0aaa2;
+}
+
+.mentor-trainees-sort {
+  margin-left: auto;
+}
+
+.mentor-trainees-sort select {
+  max-width: 160px;
+  border: 0;
+  outline: 0;
+  appearance: none;
+  background: transparent;
+  color: #68766d;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+/* =========================================
+   CARTES STAGIAIRES
+========================================= */
+
+.mentor-trainees-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.mentor-trainee-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #e7eee6;
+  border-radius: 15px;
+  background: #fff;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.mentor-trainee-card:hover,
+.mentor-trainee-card.expanded {
+  transform: translateY(-2px);
+  border-color: #cbdcc9;
+  box-shadow: 0 9px 25px rgba(48, 77, 54, .07);
+}
+
+.mentor-trainee-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mentor-trainee-avatar {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  border-radius: 15px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.mentor-trainee-avatar.sage {
+  background: #e2f0e2;
+  color: #4e7956;
+}
+
+.mentor-trainee-avatar.lilac {
+  background: #efebfa;
+  color: #756b9a;
+}
+
+.mentor-trainee-avatar.peach {
+  background: #f8ebe1;
+  color: #956e50;
+}
+
+/* Statuts */
+
+.mentor-trainee-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.mentor-trainee-status i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.mentor-trainee-status.active {
+  background: #eaf5eb;
+  color: #43804f;
+}
+
+.mentor-trainee-status.upcoming {
+  background: #fff5e5;
+  color: #ad8140;
+}
+
+.mentor-trainee-status.completed {
+  background: #eaf1f7;
+  color: #6485a0;
+}
+
+.mentor-trainee-status.unknown {
+  background: #f1f2f0;
+  color: #858d87;
+}
+
+/* Identité */
+
+.mentor-trainee-identity {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 17px 0;
+}
+
+.mentor-trainee-identity h3 {
+  margin: 0 0 7px;
+  color: #293e30;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.mentor-trainee-identity > div > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-wrap: anywhere;
+  color: #8b978e;
+  font-size: 11px;
+}
+
+.mentor-trainee-card-index {
+  color: #bdc8bd;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Projet */
+
+.mentor-trainee-project {
+  display: grid;
+  gap: 9px;
+  padding: 14px;
+  border: 1px solid #edf1eb;
+  border-radius: 11px;
+  background: #f7faf6;
+}
+
+.mentor-trainee-project > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #829387;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .8px;
+}
+
+.mentor-trainee-project strong {
+  color: #465d4b;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* Dates */
+
+.mentor-trainee-progress {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 17px 0;
+}
+
+.mentor-trainee-progress > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 11px 12px;
+  border: 1px solid #edf1ec;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.mentor-trainee-progress > div span {
+  color: #8b978e;
+  font-size: 10px;
+}
+
+.mentor-trainee-progress > div strong {
+  color: #425c48;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Footer */
+
+.mentor-trainee-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid #edf1ed;
+}
+
+.mentor-trainee-card-footer > span {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+  color: #809087;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mentor-trainee-card-footer > span svg {
+  flex: 0 0 auto;
+  color: #63906a;
+}
+
+.mentor-trainee-card-footer button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border: 0;
+  border-radius: 8px;
+  background: #edf5eb;
+  color: #4d7957;
+  font-size: 10px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease;
+}
+
+.mentor-trainee-card-footer button:hover {
+  background: #dcebd9;
+  color: #315c3c;
+}
+
+.mentor-trainee-card-footer button svg {
+  transition: transform .2s ease;
+}
+
+.mentor-trainee-card-footer button:hover svg {
+  transform: translateX(3px);
+}
+
+.mentor-trainee-card.expanded .mentor-trainee-card-footer button svg {
+  transform: rotate(90deg);
+}
+
+/* =========================================
+   DETAILS
+========================================= */
+
+.mentor-trainee-details {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+  padding: 17px;
+  border: 1px solid #e8eee6;
+  border-radius: 11px;
+  background: #f8faf7;
+  animation: trainee-details-in .2s ease;
+}
+
+@keyframes trainee-details-in {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mentor-trainee-next-step {
+  display: grid;
+  gap: 8px;
+}
+
+.mentor-trainee-next-step > span,
+.mentor-trainee-skills > span {
+  color: #87958b;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+.mentor-trainee-next-step strong {
+  display: flex;
+  align-items: center;
+  overflow-wrap: anywhere;
+  color: #506354;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.mentor-trainee-skills {
+  display: grid;
+  gap: 10px;
+}
+
+.mentor-trainee-skills > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.mentor-trainee-skills i {
+  padding: 7px 10px;
+  border: 1px solid #e2eadf;
+  border-radius: 7px;
+  background: #fff;
+  color: #627468;
+  font-size: 10px;
+  font-style: normal;
+}
+
+.mentor-trainee-skills small {
+  color: #98a49a;
+  font-size: 10px;
+}
+
+/* =========================================
+   CHARGEMENT / ERREUR / VIDE
+========================================= */
+
+.mentor-trainees-empty {
+  display: grid;
+  justify-items: center;
+  padding: 55px 15px;
+  text-align: center;
+}
+
+.mentor-trainees-empty > span {
+  display: grid;
+  width: 55px;
+  height: 55px;
+  place-items: center;
+  border-radius: 15px;
+  background: #eef5ec;
+  color: #719275;
+}
+
+.mentor-trainees-empty h3 {
+  margin: 15px 0 7px;
+  color: #304635;
+  font-size: 15px;
+}
+
+.mentor-trainees-empty p {
+  max-width: 400px;
+  margin: 0;
+  color: var(--trainee-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.mentor-trainees-empty button {
+  margin-top: 17px;
+  padding: 10px 16px;
+  border: 1px solid #dce8da;
+  border-radius: 8px;
+  background: #f0f6ee;
+  color: #47754f;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background .2s ease;
+}
+
+.mentor-trainees-empty button:hover {
+  background: #e1eedf;
+}
+
+/* Accessibilité */
+
+.mentor-trainees-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+  .mentor-trainees-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .mentor-trainees-decor {
+    right: 240px;
+  }
+}
+
+@media (max-width: 900px) {
+  .mentor-trainees-hero {
+    padding: 27px;
+  }
+
+  .mentor-trainees-hero-note {
+    max-width: 250px;
+  }
+
+  .mentor-trainees-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mentor-trainees-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mentor-trainees-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .mentor-trainees-search {
+    max-width: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .mentor-trainees-hero {
+    min-height: 230px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+    padding: 23px 20px;
+  }
+
+  .mentor-trainees-hero h1 {
+    font-size: 29px;
+  }
+
+  .mentor-trainees-hero p {
+    font-size: 12px;
+  }
+
+  .mentor-trainees-hero-note {
+    max-width: 100%;
+    padding: 11px;
+  }
+
+  .mentor-trainees-decor {
+    top: 5px;
+    right: -100px;
+  }
+
+  .mentor-trainees-summary {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .mentor-trainees-summary-card {
+    min-height: 105px;
+    padding: 13px 10px;
+  }
+
+  .mentor-trainees-summary-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .mentor-trainees-summary-card > div > strong {
+    font-size: 21px;
+  }
+
+  .mentor-trainees-list-section {
+    padding: 18px 13px;
+  }
+
+  .mentor-trainees-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mentor-trainees-toolbar {
+    gap: 9px;
+  }
+
+  .mentor-trainees-search {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .mentor-trainees-sort {
+    margin-left: 0;
+  }
+
+  .mentor-trainee-card {
+    padding: 15px;
+  }
+
+  .mentor-trainee-identity h3 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .mentor-trainees-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .mentor-trainee-progress {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mentor-trainees *,
+  .mentor-trainees *::before,
+  .mentor-trainees *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

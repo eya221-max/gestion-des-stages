@@ -1,0 +1,102 @@
+.register-content {
+  padding-top: 42px;
+  padding-bottom: 42px;
+}
+
+.register-card {
+  width: min(100%, 460px);
+}
+
+.register-heading {
+  margin-bottom: 26px;
+}
+
+.register-heading h2 {
+  font-size: clamp(1.8rem, 2.5vw, 2.25rem);
+}
+
+.register-form .login-input-wrap {
+  margin-bottom: 16px;
+}
+
+.register-form .login-submit {
+  margin-top: 8px;
+}
+
+.register-form .login-submit svg {
+  width: 18px;
+}
+
+.selected-project-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  margin-bottom: 18px;
+  border: 1px solid #d7e6d7;
+  border-radius: 10px;
+  background: #f2f7f1;
+  color: #5c715f;
+  font-size: 0.78rem;
+}
+
+.selected-project-banner svg {
+  flex: 0 0 auto;
+  color: #4d8058;
+}
+
+.selected-project-banner strong {
+  color: #2f5e3a;
+}
+
+.register-signin {
+  margin-top: 22px;
+}
+
+.register-benefit {
+  z-index: 1;
+  display: flex;
+  max-width: 430px;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 18px;
+  border: 1px solid rgba(211, 230, 207, 0.17);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+}
+
+.register-benefit-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 13px;
+  background: rgba(169, 201, 157, 0.18);
+  color: #c1d9b5;
+}
+
+.register-benefit strong,
+.register-benefit div > span {
+  display: block;
+}
+
+.register-benefit strong {
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.register-benefit div > span {
+  margin-top: 5px;
+  color: #c2d1c1;
+  font-size: 0.79rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  .register-content {
+    padding-top: 38px;
+    padding-bottom: 48px;
+  }
+}

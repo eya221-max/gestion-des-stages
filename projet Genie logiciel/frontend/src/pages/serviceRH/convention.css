@@ -1,0 +1,1244 @@
+/* ==========================================
+   DEVTEC - GESTION DES CONVENTIONS
+========================================== */
+
+.conventions-page {
+  --primary: #397552;
+  --primary-dark: #254c35;
+  --text: #263b2d;
+  --muted: #78877c;
+  --border: #e2ebe3;
+
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+  color: var(--text);
+  font-family: inherit;
+}
+
+.conventions-page * {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.conventions-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px;
+  border: 1px solid #dce8df;
+  border-radius: 20px;
+  background: linear-gradient(
+    120deg,
+    #ffffff 10%,
+    #eaf4ec 100%
+  );
+  box-shadow: 0 5px 20px rgba(35, 67, 44, .04);
+}
+
+.conventions-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.conventions-back {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: 1px solid #dce8df;
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--primary);
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.conventions-back:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.conventions-eyebrow {
+  margin: 0 0 7px;
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.conventions-heading h1 {
+  margin: 0;
+  color: var(--primary-dark);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -.8px;
+}
+
+.conventions-subtitle {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.conventions-total {
+  flex-shrink: 0;
+  padding: 9px 15px;
+  border: 1px solid #d6e7d9;
+  border-radius: 30px;
+  background: #ffffff;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   STATISTIQUES
+========================================== */
+
+.conventions-summary {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.conventions-summary article {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 110px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(35, 67, 44, .045);
+  transition: .2s ease;
+}
+
+.conventions-summary article:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(35, 67, 44, .08);
+}
+
+.conventions-summary .summary-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: #eaf4eb;
+  color: var(--primary);
+}
+
+.conventions-summary article div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.conventions-summary small {
+  color: #718075;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.conventions-summary strong {
+  color: var(--primary-dark);
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* ==========================================
+   CARTE PRINCIPALE
+========================================== */
+
+.conventions-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(35, 67, 44, .045);
+}
+
+.conventions-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.conventions-list-heading h2 {
+  margin: 0;
+  color: var(--primary-dark);
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.conventions-list-heading p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ==========================================
+   RECHERCHE
+========================================== */
+
+.conventions-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(340px, 100%);
+  min-height: 45px;
+  padding: 0 13px;
+  border: 1px solid #e0e8e1;
+  border-radius: 10px;
+  background: #f8faf8;
+  color: #718075;
+  transition: .2s ease;
+}
+
+.conventions-search:focus-within {
+  border-color: #85b18e;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(57, 117, 82, .08);
+}
+
+.conventions-search > svg {
+  flex-shrink: 0;
+}
+
+.conventions-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #354c3b;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.conventions-search input::placeholder {
+  color: #8b998f;
+}
+
+.conventions-search input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.conventions-search button {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.conventions-search button:hover {
+  background: #e7efe8;
+  color: var(--primary);
+}
+
+/* ==========================================
+   TABLEAU
+========================================== */
+
+.conventions-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #a5bdaa #f1f5f1;
+}
+
+.conventions-table {
+  width: 100%;
+  min-width: 1000px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.conventions-table th {
+  padding: 16px 12px;
+  border-bottom: 1px solid #dce8df;
+  background: #edf5ee;
+  color: #58725e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.conventions-table th:nth-child(1) {
+  width: 13%;
+  padding-left: 20px;
+}
+
+.conventions-table th:nth-child(2) {
+  width: 16%;
+}
+
+.conventions-table th:nth-child(3) {
+  width: 19%;
+}
+
+.conventions-table th:nth-child(4) {
+  width: 10%;
+}
+
+.conventions-table th:nth-child(5) {
+  width: 13%;
+}
+
+.conventions-table th:nth-child(6) {
+  width: 12%;
+}
+
+.conventions-table th:nth-child(7) {
+  width: 17%;
+}
+
+.conventions-table td {
+  padding: 20px 12px;
+  border-bottom: 1px solid #edf2ed;
+  color: #52675a;
+  font-size: 12px;
+  line-height: 1.6;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+
+.conventions-table td:first-child {
+  padding-left: 20px;
+}
+
+.conventions-table tbody tr {
+  transition: background .2s ease;
+}
+
+.conventions-table tbody tr:hover {
+  background: #f7faf7;
+}
+
+.conventions-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ==========================================
+   NUMÉRO DE CONVENTION
+========================================== */
+
+.convention-number {
+  max-width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #d5e6d8;
+  border-radius: 8px;
+  background: #edf5ee;
+  color: var(--primary);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.convention-number:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+/* ==========================================
+   STAGIAIRE
+========================================== */
+
+.convention-intern {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.convention-intern > span {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: 1px solid #d9e9db;
+  border-radius: 11px;
+  background: #eaf4eb;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.convention-intern div {
+  min-width: 0;
+}
+
+.convention-intern strong {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   PROJET ET MENTOR
+========================================== */
+
+.convention-project {
+  color: #354c3b;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.convention-mentor {
+  color: #52675a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.convention-period {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: #65776a;
+  font-size: 11px;
+}
+
+.convention-date {
+  color: #65776a;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* ==========================================
+   BOUTONS VOIR ET IMPRIMER
+========================================== */
+
+.convention-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.convention-view-button,
+.open-print-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 35px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.convention-view-button {
+  border: 1px solid #c8ddcc;
+  background: #ffffff;
+  color: var(--primary);
+}
+
+.convention-view-button:hover {
+  background: #edf5ee;
+  border-color: #91b49a;
+}
+
+.open-print-button {
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.open-print-button:hover {
+  border-color: var(--primary-dark);
+  background: var(--primary-dark);
+  box-shadow: 0 5px 12px rgba(57, 117, 82, .18);
+}
+
+.convention-actions svg {
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   PIED DU TABLEAU
+========================================== */
+
+.conventions-table-footer {
+  padding: 15px 22px;
+  border-top: 1px solid var(--border);
+  background: #fafcfa;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   LISTE VIDE
+========================================== */
+
+.conventions-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 240px;
+  padding: 30px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.conventions-empty > svg {
+  color: #91b49a;
+}
+
+.conventions-empty h3 {
+  margin: 0;
+  color: var(--primary-dark);
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.conventions-empty p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   MODAL
+========================================== */
+
+.convention-modal-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(20, 35, 25, .65);
+  backdrop-filter: blur(6px);
+}
+
+.convention-document-modal {
+  display: flex;
+  flex-direction: column;
+  width: min(960px, 100%);
+  height: min(900px, calc(100dvh - 40px));
+  min-height: 0;
+  max-height: 100%;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #e8eee9;
+  box-shadow: 0 25px 80px rgba(20, 38, 25, .3);
+  animation: convention-enter .25s ease-out;
+}
+
+@keyframes convention-enter {
+
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* ==========================================
+   BARRE DU DOCUMENT
+========================================== */
+
+.document-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  gap: 15px;
+  min-height: 74px;
+  padding: 15px 22px;
+  border-bottom: 1px solid #dce8df;
+  background: #ffffff;
+}
+
+.document-toolbar > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.document-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #edf5ee;
+  color: #397552;
+}
+
+.document-toolbar p {
+  margin: 0 0 5px;
+  color: #718075;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.document-toolbar h2 {
+  margin: 0;
+  color: #254c35;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.document-print {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 10px 14px;
+  border: 1px solid #397552;
+  border-radius: 10px;
+  background: #397552;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.document-print:hover {
+  background: #254c35;
+}
+
+.document-close {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 1px solid #e2ebe3;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #718075;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.document-close:hover {
+  border-color: #f1cece;
+  background: #fcecec;
+  color: #b42318;
+}
+
+/* ==========================================
+   DOCUMENT A4
+========================================== */
+
+.convention-document {
+  flex: 1;
+  width: 210mm;
+  max-width: calc(100% - 36px);
+  min-height: 0;
+  margin: 18px auto;
+  padding: 14mm;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #91ad98 #edf1ed;
+  background: #ffffff;
+  color: #26372d;
+  box-shadow: 0 8px 30px rgba(35, 67, 44, .12);
+}
+
+/* ==========================================
+   EN-TÊTE DU DOCUMENT
+========================================== */
+
+.document-brand {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid #397552;
+}
+
+.document-brand > div:first-child {
+  display: grid;
+  gap: 5px;
+}
+
+.document-brand > div:first-child strong {
+  color: #254c35;
+  font-size: 23px;
+}
+
+.document-brand > div:first-child strong span {
+  color: #63856b;
+}
+
+.document-brand > div:first-child small {
+  color: #718075;
+  font-size: 10px;
+}
+
+.document-reference {
+  display: grid;
+  justify-items: end;
+  gap: 6px;
+  padding: 10px 13px;
+  border: 1px solid #dce8df;
+  border-radius: 8px;
+}
+
+.document-reference small {
+  color: #718075;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.document-reference strong {
+  color: #397552;
+  font-size: 13px;
+}
+
+.convention-document > h2 {
+  margin: 28px 0 7px;
+  color: #254c35;
+  font-size: 24px;
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.document-subtitle {
+  margin: 0 0 25px;
+  color: #718075;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* ==========================================
+   SECTIONS DU DOCUMENT
+========================================== */
+
+.convention-document section {
+  margin-top: 16px;
+  overflow: hidden;
+  border: 1px solid #e2ebe3;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.convention-document section h3 {
+  margin: 0;
+  padding: 12px 14px;
+  border-bottom: 1px solid #e2ebe3;
+  background: #edf5ee;
+  color: #397552;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.convention-document section > p {
+  margin: 0;
+  padding: 15px;
+  color: #26372d;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   INFORMATIONS GÉNÉRALES
+========================================== */
+
+.document-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.document-grid > div {
+  display: grid;
+  gap: 7px;
+  padding: 15px;
+  min-width: 0;
+}
+
+.document-grid > div:first-child {
+  border-right: 1px solid #e2ebe3;
+}
+
+.document-grid small {
+  color: #78877c;
+  font-size: 10px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.document-grid strong {
+  color: #26372d;
+  font-size: 12px;
+}
+
+.document-grid p {
+  margin: 0;
+  color: #65776a;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   OBJECTIFS DU STAGE
+========================================== */
+
+.document-objectifs {
+  display: grid;
+  gap: 8px;
+  padding: 15px;
+  border-top: 1px solid #e2ebe3;
+  background: #fafcfa;
+}
+
+.document-objectifs small {
+  color: #78877c;
+  font-size: 10px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.document-objectifs p {
+  margin: 0;
+  color: #26372d;
+  font-size: 12px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   DATE DE CRÉATION
+========================================== */
+
+.document-creation-date {
+  margin-top: 25px;
+  color: #405c49;
+  font-size: 12px;
+  text-align: right;
+}
+
+/* ==========================================
+   SIGNATURES
+========================================== */
+
+.document-signatures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.document-signatures > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-height: 100px;
+  padding: 15px 8px;
+  border-top: 1px solid #aebbae;
+  text-align: center;
+}
+
+.document-signatures strong {
+  color: #26372d;
+  font-size: 12px;
+}
+
+.document-signatures span {
+  color: #78877c;
+  font-size: 10px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+  .conventions-header {
+    flex-wrap: wrap;
+    padding: 20px;
+  }
+
+  .conventions-heading h1 {
+    font-size: 24px;
+  }
+
+  .conventions-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .conventions-search {
+    width: 100%;
+  }
+
+  .convention-modal-backdrop {
+    padding: 0;
+  }
+
+  .convention-document-modal {
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+  }
+
+  .convention-document {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 25px;
+  }
+
+}
+
+@media screen and (max-width: 520px) {
+
+  .conventions-page {
+    gap: 15px;
+  }
+
+  .conventions-header {
+    padding: 15px;
+  }
+
+  .conventions-heading {
+    gap: 10px;
+  }
+
+  .conventions-heading h1 {
+    font-size: 20px;
+  }
+
+  .conventions-subtitle {
+    font-size: 11px;
+  }
+
+  .conventions-summary article {
+    min-height: 90px;
+    padding: 15px;
+  }
+
+  .conventions-summary strong {
+    font-size: 27px;
+  }
+
+  .conventions-toolbar {
+    padding: 15px;
+  }
+
+  .document-toolbar {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .document-toolbar h2 {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .document-print {
+    width: 40px;
+    padding: 0;
+    font-size: 0;
+  }
+
+  .document-print svg {
+    flex-shrink: 0;
+  }
+
+  .convention-document {
+    padding: 18px;
+  }
+
+  .document-brand {
+    flex-wrap: wrap;
+  }
+
+  .document-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .document-grid > div:first-child {
+    border-right: none;
+    border-bottom: 1px solid #e2ebe3;
+  }
+
+  .document-signatures {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* ==========================================
+   ACCESSIBILITÉ
+========================================== */
+
+.conventions-page button:focus-visible {
+  outline: 3px solid #a9cdb0;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .conventions-page * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .conventions-summary article:hover {
+    transform: none;
+  }
+
+}
+
+/* ==========================================
+   IMPRESSION ET EXPORT PDF
+========================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@media print {
+
+  html,
+  body {
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+
+  body:has(.printable-convention) * {
+    visibility: hidden !important;
+  }
+
+  .conventions-header,
+  .conventions-summary,
+  .conventions-card {
+    display: none !important;
+  }
+
+  .convention-modal-backdrop {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: none !important;
+    backdrop-filter: none !important;
+  }
+
+  .convention-document-modal {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .printable-convention,
+  .printable-convention * {
+    visibility: visible !important;
+  }
+
+  .printable-convention {
+    position: relative !important;
+    top: 0 !important;
+    left: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 2mm !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .document-toolbar,
+  .no-print {
+    display: none !important;
+  }
+
+  /* En-tête compact */
+
+  .printable-convention .document-brand {
+    padding-bottom: 10px;
+  }
+
+  .printable-convention .document-brand
+  > div:first-child strong {
+    font-size: 21px;
+  }
+
+  .printable-convention > h2 {
+    margin: 16px 0 5px;
+    font-size: 21px;
+  }
+
+  .printable-convention .document-subtitle {
+    margin-bottom: 12px;
+    font-size: 10px;
+  }
+
+  /* Sections compactes */
+
+  .printable-convention section {
+    margin-top: 9px;
+    overflow: visible;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .printable-convention section h3 {
+    padding: 7px 10px;
+    font-size: 11px;
+    break-after: avoid;
+  }
+
+  .printable-convention section > p {
+    padding: 8px 10px;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  /* Informations générales */
+
+  .printable-convention .document-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .printable-convention .document-grid > div {
+    padding: 8px 10px;
+    gap: 5px;
+  }
+
+  .printable-convention .document-grid small {
+    font-size: 9px;
+  }
+
+  .printable-convention .document-grid strong {
+    font-size: 11px;
+  }
+
+  .printable-convention .document-grid p {
+    font-size: 10px;
+  }
+
+  /* Objectifs */
+
+  .printable-convention .document-objectifs {
+    padding: 8px 10px;
+    gap: 5px;
+  }
+
+  .printable-convention .document-objectifs small {
+    font-size: 9px;
+  }
+
+  .printable-convention .document-objectifs p {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  /* Date de création */
+
+  .printable-convention .document-creation-date {
+    margin-top: 16px;
+    font-size: 11px;
+    break-after: avoid;
+  }
+
+  /* Signatures */
+
+  .printable-convention .document-signatures {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 30px;
+    gap: 15px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .printable-convention .document-signatures > div {
+    min-height: 65px;
+    padding: 10px 5px;
+  }
+
+  .printable-convention .document-signatures strong {
+    font-size: 11px;
+  }
+
+  .printable-convention .document-signatures span {
+    font-size: 9px;
+  }
+
+}

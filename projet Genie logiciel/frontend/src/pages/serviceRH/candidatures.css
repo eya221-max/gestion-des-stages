@@ -1,0 +1,1099 @@
+/* =========================================
+   DEVTEC - GESTION DES CANDIDATURES
+   ========================================= */
+
+.applications-page {
+  --primary: #397552;
+  --primary-dark: #254c35;
+  --text: #263b2d;
+  --muted: #78877c;
+  --border: #e2ebe3;
+  --success: #287a40;
+  --danger: #b42318;
+
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+  color: var(--text);
+  font-family: inherit;
+}
+
+.applications-page * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   EN-TÊTE
+   ========================================= */
+
+.applications-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid #dce8df;
+  border-radius: 20px;
+  background: linear-gradient(
+    120deg,
+    #ffffff 10%,
+    #eaf4ec 100%
+  );
+  box-shadow: 0 5px 20px rgba(35, 67, 44, 0.04);
+}
+
+.applications-header > div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.applications-back {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: 1px solid #dce8df;
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--primary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.applications-back:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.applications-eyebrow {
+  margin: 0 0 7px;
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.applications-header h1 {
+  margin: 0;
+  color: var(--primary-dark);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.applications-subtitle {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.applications-count {
+  flex-shrink: 0;
+  padding: 9px 15px;
+  border: 1px solid #d6e7d9;
+  border-radius: 30px;
+  background: #ffffff;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================================
+   STATISTIQUES - 3 CARTES
+   ========================================= */
+
+.applications-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.application-stat {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-width: 0;
+  min-height: 110px;
+  padding: 20px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(35, 67, 44, 0.045);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.application-stat:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(35, 67, 44, 0.08);
+}
+
+.application-stat > svg {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  padding: 12px;
+  border-radius: 14px;
+}
+
+.application-stat > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.application-stat small {
+  color: #718075;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.application-stat strong {
+  font-size: 31px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* Total */
+
+.application-stat-total {
+  border-left: 4px solid #397552;
+}
+
+.application-stat-total > svg {
+  background: #edf5ee;
+  color: #397552;
+}
+
+.application-stat-total strong {
+  color: #263b2d;
+}
+
+/* Acceptées */
+
+.application-stat-accepted {
+  border-left: 4px solid #35a05b;
+}
+
+.application-stat-accepted > svg {
+  background: #e7f7ec;
+  color: #287a40;
+}
+
+.application-stat-accepted strong {
+  color: #287a40;
+}
+
+/* Refusées */
+
+.application-stat-rejected {
+  border-left: 4px solid #dc6262;
+}
+
+.application-stat-rejected > svg {
+  background: #fcecec;
+  color: #b42318;
+}
+
+.application-stat-rejected strong {
+  color: #b42318;
+}
+
+/* =========================================
+   TRAITEMENT AUTOMATIQUE
+   ========================================= */
+
+.automatic-treatment-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 17px;
+  border: 1px solid #d7e9da;
+  border-radius: 12px;
+  background: #edf7ef;
+  color: #397552;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.automatic-treatment-info > svg {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   RECHERCHE ET FILTRES
+   ========================================= */
+
+.applications-toolbar {
+  display: grid;
+  grid-template-columns:
+    minmax(180px, 1.5fr)
+    repeat(3, minmax(125px, 1fr));
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(35, 67, 44, 0.03);
+}
+
+.applications-search,
+.applications-select {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid #e0e8e1;
+  border-radius: 10px;
+  background: #f8faf8;
+  color: #718075;
+  transition: all 0.2s ease;
+}
+
+.applications-search {
+  padding: 0 13px;
+}
+
+.applications-search > svg,
+.applications-select > svg {
+  flex-shrink: 0;
+}
+
+.applications-search:focus-within,
+.applications-select:focus-within {
+  border-color: #85b18e;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(57, 117, 82, 0.08);
+}
+
+.applications-search input,
+.applications-select select {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #354c3b;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.applications-search input::placeholder {
+  color: #8b998f;
+}
+
+.applications-select {
+  position: relative;
+  padding-left: 12px;
+}
+
+.applications-select select {
+  height: 44px;
+  padding-right: 28px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.applications-select > svg:last-child {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+
+.sort-select > span {
+  padding-right: 8px;
+  border-right: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =========================================
+   LISTE DES CANDIDATS
+   ========================================= */
+
+.applications-list {
+  display: grid;
+  gap: 15px;
+}
+
+.applications-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 3px 2px;
+}
+
+.applications-results-heading h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 750;
+}
+
+.applications-results-heading p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.applications-results-heading > span {
+  flex-shrink: 0;
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =========================================
+   CARTE DU CANDIDAT
+   ========================================= */
+
+.candidate-card {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(35, 67, 44, 0.045);
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.candidate-card:hover {
+  border-color: #bcd4c0;
+  box-shadow: 0 10px 25px rgba(35, 67, 44, 0.08);
+}
+
+/* Classement */
+
+.candidate-rank {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-right: 1px solid var(--border);
+  background: #f5f9f5;
+  color: #6c8773;
+}
+
+.candidate-rank > span {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.candidate-rank small {
+  color: #397552;
+  font-size: 8px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.candidate-rank.is-top {
+  background: #e5f2e7;
+  color: #287a40;
+}
+
+.candidate-main {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 0;
+  padding: 19px 22px;
+}
+
+/* =========================================
+   IDENTITÉ DU CANDIDAT
+   ========================================= */
+
+.candidate-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.candidate-identity {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.candidate-avatar {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border: 1px solid #d9e9db;
+  border-radius: 14px;
+  background: #eaf4eb;
+  color: var(--primary);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.candidate-identity-copy {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  min-width: 0;
+}
+
+.candidate-heading h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   STATUTS
+   ========================================= */
+
+.candidate-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.candidate-status.accepted {
+  border: 1px solid #cce8d3;
+  background: #e8f6ec;
+  color: #287a40;
+}
+
+.candidate-status.rejected,
+.candidate-status.refused {
+  border: 1px solid #f1cece;
+  background: #fcecec;
+  color: #b42318;
+}
+
+/* Sécurité pour les éventuels anciens dossiers */
+
+.candidate-status.pending {
+  border: 1px solid #f0dfbd;
+  background: #fff4df;
+  color: #946719;
+}
+
+/* =========================================
+   PROJET VISÉ
+   ========================================= */
+
+.candidate-project {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 310px;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: #f8faf8;
+  color: var(--primary);
+}
+
+.candidate-project > svg {
+  flex-shrink: 0;
+}
+
+.candidate-project > span {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.candidate-project small,
+.candidate-degree small {
+  color: #78877c;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.candidate-project strong {
+  color: #354c3b;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   MOTIF DU REFUS
+   ========================================= */
+
+.candidate-refusal-reason {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 1px solid #f4d1d1;
+  border-left: 4px solid #dc4545;
+  border-radius: 10px;
+  background: #fff3f3;
+  color: #b42318;
+}
+
+.candidate-refusal-reason > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.candidate-refusal-reason strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.candidate-refusal-reason p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #a32c2c;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   INFORMATIONS DU CANDIDAT
+   ========================================= */
+
+.candidate-details {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.4fr)
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+  gap: 16px;
+  padding: 15px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.candidate-contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.candidate-contact span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #52675a;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.candidate-contact svg {
+  flex-shrink: 0;
+  color: #73917b;
+}
+
+.candidate-contact small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.candidate-degree {
+  display: grid;
+  align-content: center;
+  gap: 7px;
+  min-width: 0;
+  padding-left: 15px;
+  border-left: 1px solid var(--border);
+}
+
+.candidate-degree strong {
+  color: #354c3b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.candidate-degree > span {
+  width: fit-content;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: #f0f5f0;
+  color: #607b67;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.degree-compatibility.compatible {
+  background: #e7f6eb;
+  color: #287a40;
+}
+
+.degree-compatibility.incompatible {
+  background: #fcecec;
+  color: #b42318;
+}
+
+/* =========================================
+   SCORE DE COMPATIBILITÉ
+   ========================================= */
+
+.candidate-footer {
+  min-width: 0;
+}
+
+.candidate-match {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+  min-width: 0;
+}
+
+.candidate-score-ring {
+  display: grid;
+  place-items: center;
+  width: 94px;
+  height: 94px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    #397552 var(--score, 0deg),
+    #e9f0e9 0deg
+  );
+}
+
+.candidate-score-ring > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.candidate-score-ring strong {
+  color: #397552;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.candidate-score-ring small {
+  color: #78877c;
+  font-size: 10px;
+}
+
+/* =========================================
+   ORGANISATION DES COMPÉTENCES
+   ========================================= */
+
+.candidate-score-breakdown {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  align-content: start;
+  flex: 1;
+  min-width: 0;
+  gap: 9px 16px;
+}
+
+.candidate-score-breakdown > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  grid-column: 1 / -1;
+  color: #78877c;
+  font-size: 11px;
+}
+
+.candidate-score-breakdown > span strong {
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: #edf5ee;
+  color: #397552;
+  font-size: 11px;
+}
+
+.candidate-score-breakdown h4 {
+  margin: 0;
+  color: #354c3b;
+  font-size: 12px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+/* Première colonne : compétences du candidat */
+
+.candidate-score-breakdown h4:nth-child(2) {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.candidate-score-breakdown > div:nth-child(3) {
+  grid-column: 1;
+  grid-row: 3;
+}
+
+/* Deuxième colonne : compétences exigées */
+
+.candidate-score-breakdown h4:nth-child(4) {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.candidate-score-breakdown > div:nth-child(5) {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+/* Troisième colonne : niveaux souhaités */
+
+.candidate-score-breakdown h4:nth-child(6) {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.candidate-score-breakdown > div:nth-child(7) {
+  grid-column: 3;
+  grid-row: 3;
+}
+
+/* =========================================
+   BADGES DES COMPÉTENCES
+   ========================================= */
+
+.candidate-skills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+}
+
+.candidate-skills > span {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-width: 100%;
+  padding: 6px 9px;
+  border: 1px solid #dfe9e0;
+  border-radius: 7px;
+  background: #f4f8f4;
+  color: #52705b;
+  font-size: 11px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.candidate-skills svg {
+  flex-shrink: 0;
+  color: #397552;
+}
+
+/* Compétence compatible */
+
+.candidate-skills span.skill-matched {
+  border-color: #cde6d2;
+  background: #e9f6ec;
+  color: #287a40;
+}
+
+.candidate-skills span.skill-matched svg {
+  color: #287a40;
+}
+
+/* Compétence manquante */
+
+.candidate-skills span.skill-missing {
+  border-color: #f1d1d1;
+  background: #fceeee;
+  color: #b42318;
+}
+
+.candidate-skills span.skill-missing svg {
+  color: #b42318;
+}
+
+/* Poids de la compétence */
+
+.candidate-skills span small {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.candidate-skills > small {
+  color: #879188;
+  font-size: 11px;
+}
+
+/* =========================================
+   CHARGEMENT, ERREUR ET LISTE VIDE
+   ========================================= */
+
+.applications-error,
+.applications-loading,
+.applications-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 140px;
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: #ffffff;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.applications-error {
+  min-height: 55px;
+  border-color: #f0d1d1;
+  background: #fff5f5;
+  color: #b42318;
+}
+
+.applications-empty h3 {
+  margin: 0;
+  color: #354c3b;
+  font-size: 17px;
+}
+
+.applications-empty p,
+.applications-loading p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   ACCESSIBILITÉ
+   ========================================= */
+
+.applications-back:focus-visible {
+  outline: 3px solid #a9cdb0;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   RESPONSIVE - TABLETTE
+   ========================================= */
+
+@media (max-width: 1150px) {
+
+  .applications-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .application-stat {
+    gap: 11px;
+    padding: 15px;
+  }
+
+  .application-stat > svg {
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+  }
+
+  .application-stat strong {
+    font-size: 26px;
+  }
+
+  .candidate-score-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .candidate-match {
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+   ========================================= */
+
+@media (max-width: 750px) {
+
+  .applications-page {
+    gap: 15px;
+  }
+
+  .applications-header {
+    flex-wrap: wrap;
+    padding: 18px;
+  }
+
+  .applications-header h1 {
+    font-size: 23px;
+  }
+
+  .applications-subtitle {
+    font-size: 12px;
+  }
+
+  .applications-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .application-stat {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .application-stat small {
+    font-size: 10px;
+  }
+
+  .application-stat strong {
+    font-size: 24px;
+  }
+
+  .applications-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .candidate-card {
+    grid-template-columns: 1fr;
+  }
+
+  .candidate-rank {
+    flex-direction: row;
+    min-height: 36px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .candidate-rank > span {
+    font-size: 14px;
+  }
+
+  .candidate-main {
+    padding: 15px;
+  }
+
+  .candidate-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .candidate-project {
+    max-width: none;
+  }
+
+  .candidate-details {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .candidate-degree {
+    padding: 12px 0 0;
+    border-left: none;
+    border-top: 1px solid var(--border);
+  }
+
+  .candidate-match {
+    gap: 15px;
+  }
+
+  .candidate-score-ring {
+    width: 76px;
+    height: 76px;
+  }
+
+  .candidate-score-ring > div {
+    width: 63px;
+    height: 63px;
+  }
+
+  .candidate-score-ring strong {
+    font-size: 13px;
+  }
+
+  .applications-results-heading h2 {
+    font-size: 17px;
+  }
+}
+
+/* =========================================
+   PETITS ÉCRANS
+   ========================================= */
+
+@media (max-width: 420px) {
+
+  .applications-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .application-stat {
+    flex-direction: row;
+    align-items: center;
+    min-height: 80px;
+  }
+
+  .candidate-match {
+    flex-direction: column;
+  }
+
+  .applications-results-heading {
+    flex-wrap: wrap;
+  }
+
+  .automatic-treatment-info {
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   RÉDUCTION DES ANIMATIONS
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .application-stat,
+  .candidate-card,
+  .applications-back,
+  .applications-search,
+  .applications-select {
+    transition: none;
+  }
+
+  .application-stat:hover {
+    transform: none;
+  }
+}
